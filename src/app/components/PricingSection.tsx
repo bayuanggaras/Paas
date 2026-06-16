@@ -120,7 +120,7 @@ export default function PricingSection({
                   className="text-[#0a0d14] font-semibold text-[17px]"
                   style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
                 >
-                  Select Node Class
+                  Select Node Class:
                 </span>
                 <DropdownMenu>
                   <DropdownMenuTrigger asChild>
@@ -271,30 +271,7 @@ export default function PricingSection({
               Estimated Pricing
             </h3>
 
-            <div className="flex flex-col gap-3 text-[15px]" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
-              <div className="flex justify-between">
-                <span className="text-[#6b7280]">Node Class</span>
-                <span className="text-[#0a0d14] font-semibold">{nodeClass}</span>
-              </div>
-              <div className="flex justify-between">
-                <span className="text-[#6b7280]">vCPU ({vcpu}vCPU)</span>
-                <span className="text-[#0a0d14] font-semibold">Rp {vcpu * vcpuRate}/hr</span>
-              </div>
-              <div className="flex justify-between">
-                <span className="text-[#6b7280]">Memory ({mem}GB)</span>
-                <span className="text-[#0a0d14] font-semibold">Rp {mem * memRate}/hr</span>
-              </div>
-            </div>
-
-            <div className="h-px bg-[#e5e7eb]" />
-
-            <div>
-              <p
-                className="text-[#0a0d14] text-[15px]"
-                style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
-              >
-                per hour
-              </p>
+             <div>
               <div className="flex items-baseline gap-1">
                 <span
                   className="font-semibold text-[30px]"
@@ -312,18 +289,9 @@ export default function PricingSection({
                   /hr
                 </span>
               </div>
-            </div>
-
-            <div>
-              <p
-                className="text-[#0a0d14] text-[15px]"
-                style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
-              >
-                est. monthly
-              </p>
-              <div className="flex items-baseline gap-1">
+               <div className="flex items-baseline gap-1">
                 <span
-                  className="font-semibold text-[20px] text-[#0a0d14]"
+                  className="text-[#0a0d14] text-[15px]"
                   style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
                 >
                   Rp {monthly.toLocaleString()}
@@ -334,14 +302,24 @@ export default function PricingSection({
               </div>
             </div>
 
-            <p
-              className="text-[#6b7280] text-[13px] leading-relaxed"
-              style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
-            >
-              Compute pricing only — storage billed separately based on type and usage.
-            </p>
+                    <div className="h-px bg-[#e5e7eb]" />
+            <div className="flex flex-col gap-3 text-[15px]" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+              <div className="flex justify-between">
+                <span className="text-[#6b7280]">Node Class</span>
+                <span className="text-[#0a0d14] font-semibold">{nodeClass}</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-[#6b7280]">vCPU ({vcpu}vCPU)</span>
+                <span className="text-[#0a0d14] font-semibold">Rp {vcpu * vcpuRate}/hr</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-[#6b7280]">Memory ({mem}GB)</span>
+                <span className="text-[#0a0d14] font-semibold">Rp {mem * memRate}/hr</span>
+              </div>
+            </div>
 
-            <button
+            
+ <button
               className="w-full flex items-center justify-center gap-4 py-4 rounded-[12px] text-white font-semibold text-[15px] hover:opacity-90 transition-opacity"
               style={{
                 fontFamily: "'Plus Jakarta Sans', sans-serif",
@@ -353,6 +331,16 @@ export default function PricingSection({
                 <path d={svgPaths.p15a24580} fill="white" />
               </svg>
             </button>
+           
+
+            <p
+              className="text-[#6b7280] text-[13px] leading-relaxed"
+              style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
+            >
+              Compute pricing only — storage billed separately based on type and usage.
+            </p>
+
+           
           </div>
         </div>
       </div>
